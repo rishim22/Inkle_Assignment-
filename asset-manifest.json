@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Inkle_Assignment-/static/css/main.b0f17deb.css",
+    "main.js": "/Inkle_Assignment-/static/js/main.87872103.js",
+    "index.html": "/Inkle_Assignment-/index.html",
+    "main.b0f17deb.css.map": "/Inkle_Assignment-/static/css/main.b0f17deb.css.map",
+    "main.87872103.js.map": "/Inkle_Assignment-/static/js/main.87872103.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b0f17deb.css",
+    "static/js/main.87872103.js"
+  ]
+}
